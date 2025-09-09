@@ -1,0 +1,623 @@
+/*
+========================================
+GeniusPBX - Responsive Design
+Mobile-first approach with Tesla-level polish
+========================================
+*/
+
+/* Mobile First Base Styles */
+/* Base styles are already mobile-friendly in styles.css */
+
+/* Small Mobile Devices (320px - 479px) */
+@media (max-width: 479px) {
+  /* Container adjustments */
+  .container {
+    padding: 0 var(--space-4);
+  }
+  
+  /* Typography scaling */
+  .hero__title {
+    font-size: clamp(1.875rem, 6vw, 2.5rem);
+    letter-spacing: -1px;
+  }
+  
+  .section-title {
+    font-size: var(--text-3xl);
+  }
+  
+  .hero__subtitle {
+    font-size: var(--text-base);
+    margin-bottom: var(--space-8);
+  }
+  
+  /* Navigation */
+  .navbar {
+    padding: var(--space-3) 0;
+  }
+  
+  .navbar__logo {
+    font-size: var(--text-xl);
+  }
+  
+  /* Hero adjustments */
+  .hero {
+    padding-top: 60px;
+    min-height: 90vh;
+  }
+  
+  .hero__cta {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  /* Floating stats - hide on very small screens */
+  .hero__floating-stats {
+    display: none;
+  }
+  
+  /* Features grid */
+  .features__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .feature-card {
+    padding: var(--space-6);
+  }
+  
+  .feature-card__stats {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  /* Calculator */
+  .calculator__container {
+    padding: var(--space-6);
+  }
+  
+  .calculator__inputs {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .savings-breakdown {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  /* Testimonials */
+  .testimonial-carousel {
+    height: 600px;
+  }
+  
+  .testimonial-card {
+    padding: var(--space-6);
+  }
+  
+  .testimonial-card__quote {
+    font-size: var(--text-base);
+  }
+  
+  .testimonial-card--prev,
+  .testimonial-card--next {
+    display: none; /* Hide side cards on mobile */
+  }
+  
+  /* Integrations */
+  .integrations__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+  
+  .integration-item {
+    height: 100px;
+    padding: var(--space-4);
+  }
+  
+  .integration-item__logo {
+    font-size: var(--text-base);
+  }
+  
+  /* Comparison table */
+  .comparison-table__cell {
+    padding: var(--space-3);
+    font-size: var(--text-sm);
+  }
+  
+  /* Footer CTA */
+  .footer-cta__title {
+    font-size: var(--text-4xl);
+  }
+  
+  .footer-cta__subtitle {
+    font-size: var(--text-base);
+  }
+  
+  .footer-cta__actions {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  /* Footer */
+  .footer__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    text-align: center;
+  }
+}
+
+/* Mobile Devices (480px - 639px) */
+@media (min-width: 480px) and (max-width: 639px) {
+  /* Show floating stats but smaller */
+  .floating-stat {
+    width: 150px;
+    height: 100px;
+    padding: var(--space-4);
+  }
+  
+  .floating-stat__value {
+    font-size: var(--text-xl);
+  }
+  
+  .floating-stat__label {
+    font-size: var(--text-xs);
+  }
+  
+  /* Features grid - 1 column but more space */
+  .features__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  /* Calculator inputs */
+  .calculator__inputs {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  /* Integrations - 3 columns */
+  .integrations__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet Portrait (640px - 767px) */
+@media (min-width: 640px) and (max-width: 767px) {
+  /* Hero improvements */
+  .hero__title {
+    font-size: clamp(2.5rem, 7vw, 3.5rem);
+  }
+  
+  .hero__subtitle {
+    font-size: var(--text-lg);
+  }
+  
+  /* Features - 1 column but larger */
+  .features__grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .feature-card {
+    padding: var(--space-10);
+  }
+  
+  /* Calculator - 2 columns for some inputs */
+  .calculator__inputs {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+  }
+  
+  /* Testimonials side cards visible but small */
+  .testimonial-card--prev,
+  .testimonial-card--next {
+    display: block;
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  
+  /* Integrations - 4 columns */
+  .integrations__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  /* Footer - 2 columns */
+  .footer__content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Landscape (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Navigation improvements */
+  .navbar__menu {
+    gap: var(--space-6);
+  }
+  
+  /* Hero enhancements */
+  .hero__title {
+    font-size: clamp(3rem, 7vw, 4rem);
+  }
+  
+  .floating-stat {
+    width: 180px;
+    height: 110px;
+  }
+  
+  /* Features - 2 columns */
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+  
+  /* Calculator */
+  .calculator__inputs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  /* Testimonials */
+  .testimonial-card--prev,
+  .testimonial-card--next {
+    opacity: 0.5;
+    transform: scale(0.9);
+  }
+  
+  /* Integrations */
+  .integrations__grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  /* Comparison table improvements */
+  .comparison-table {
+    max-width: 800px;
+  }
+  
+  /* Footer - 2 columns */
+  .footer__content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-10);
+  }
+}
+
+/* Desktop Small (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  /* Features - 2 columns optimized */
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-10);
+    max-width: 1000px;
+  }
+  
+  /* Calculator */
+  .calculator__container {
+    max-width: 900px;
+  }
+  
+  /* Integrations - 4 columns */
+  .integrations__grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 900px;
+  }
+  
+  /* Footer - 4 columns */
+  .footer__content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Desktop Large (1280px - 1535px) */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  /* Features - 3 columns */
+  .features__grid {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+  }
+  
+  /* Integrations optimized */
+  .integrations__grid {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1000px;
+  }
+}
+
+/* Desktop Extra Large (1536px+) */
+@media (min-width: 1536px) {
+  /* Container max-width already set to 1400px */
+  
+  /* Features - full 3 columns with better spacing */
+  .features__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-12);
+  }
+  
+  /* Hero title can be larger */
+  .hero__title {
+    font-size: clamp(4rem, 6vw, 6rem);
+  }
+  
+  /* More spacing for premium feel */
+  .section-header {
+    margin-bottom: var(--space-20);
+  }
+  
+  /* Testimonial cards can be larger */
+  .testimonial-card {
+    max-width: 700px;
+  }
+  
+  /* Integrations - could go to 6 columns on very large screens */
+  @media (min-width: 1800px) {
+    .integrations__grid {
+      grid-template-columns: repeat(6, 1fr);
+    }
+  }
+}
+
+/* Landscape Phone Specific */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: 100vh;
+    padding-top: 60px;
+  }
+  
+  .hero__content {
+    padding: var(--space-4) var(--space-6);
+  }
+  
+  .hero__title {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    margin-bottom: var(--space-4);
+  }
+  
+  .hero__subtitle {
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-6);
+  }
+  
+  .hero__cta {
+    margin-bottom: var(--space-6);
+  }
+  
+  .hero__scroll-indicator {
+    display: none;
+  }
+  
+  /* Hide floating stats in landscape mobile */
+  .hero__floating-stats {
+    display: none;
+  }
+}
+
+/* Touch Device Optimizations */
+@media (pointer: coarse) {
+  /* Larger touch targets */
+  .btn {
+    min-height: 48px;
+    padding: var(--space-4) var(--space-8);
+  }
+  
+  .navbar__link {
+    padding: var(--space-3) var(--space-2);
+  }
+  
+  .carousel-btn {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .back-to-top {
+    width: 60px;
+    height: 60px;
+  }
+  
+  /* Hover effects disabled */
+  .feature-card:hover,
+  .integration-item:hover,
+  .btn:hover {
+    transform: none;
+  }
+  
+  /* Custom cursor disabled */
+  .cursor,
+  .cursor-follower {
+    display: none;
+  }
+  
+  body {
+    cursor: auto;
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Crisp borders and shadows */
+  .feature-card,
+  .testimonial-card,
+  .integration-item {
+    border-width: 0.5px;
+  }
+  
+  /* Better text rendering */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Print Styles */
+@media print {
+  /* Hide interactive elements */
+  .navbar,
+  .hero__floating-stats,
+  .testimonial-carousel__controls,
+  .back-to-top,
+  .cursor,
+  .cursor-follower,
+  .loader {
+    display: none !important;
+  }
+  
+  /* Adjust colors for print */
+  .hero,
+  .features,
+  .calculator,
+  .testimonials,
+  .integrations,
+  .footer-cta,
+  .footer {
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Remove animations */
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  
+  /* Page breaks */
+  .section-header {
+    page-break-after: avoid;
+  }
+  
+  .feature-card,
+  .testimonial-card {
+    page-break-inside: avoid;
+  }
+}
+
+/* Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  /* Disable parallax */
+  .hero__grid-lines,
+  .hero__data-streams,
+  .hero__particles {
+    animation: none;
+    transform: none;
+  }
+  
+  /* Simplified hover effects */
+  .feature-card:hover,
+  .btn:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  /* Instant transitions */
+  .scroll-reveal,
+  .scroll-reveal-left,
+  .scroll-reveal-right,
+  .scroll-reveal-scale {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Dark Mode Adjustments */
+@media (prefers-color-scheme: dark) {
+  /* Enhanced contrast for accessibility */
+  .section-subtitle {
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .feature-card__description {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  
+  /* Better visibility for cards */
+  .feature-card,
+  .testimonial-card,
+  .integration-item {
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+}
+
+/* Light Mode Override (when explicitly set) */
+[data-theme="light"] {
+  /* Light theme responsive adjustments if needed */
+}
+
+/* Container Queries (Future-proofing) */
+/* Note: Container queries have limited support but included for future enhancement */
+@container (max-width: 400px) {
+  .feature-card__stats {
+    flex-direction: column;
+  }
+}
+
+@container (min-width: 800px) {
+  .calculator__inputs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Accessibility Enhancements */
+@media (prefers-contrast: high) {
+  /* Enhanced contrast ratios */
+  .navbar {
+    background: rgba(0, 10, 26, 1);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  }
+  
+  .feature-card,
+  .testimonial-card,
+  .integration-item {
+    border-width: 2px;
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .btn {
+    border-width: 2px;
+  }
+  
+  .section-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+  }
+}
+
+/* Focus Management for Keyboard Navigation */
+@media (any-hover: none) {
+  /* Touch device focus improvements */
+  .btn:focus,
+  .navbar__link:focus,
+  .carousel-btn:focus {
+    outline: 3px solid var(--teal-start);
+    outline-offset: 2px;
+  }
+}
+
+/* Very Large Screens (4K+) */
+@media (min-width: 2560px) {
+  /* Scale up proportionally */
+  .container {
+    max-width: 1800px;
+  }
+  
+  .hero__title {
+    font-size: clamp(5rem, 6vw, 8rem);
+  }
+  
+  .section-title {
+    font-size: var(--text-6xl);
+  }
+  
+  /* More generous spacing */
+  .features,
+  .calculator,
+  .testimonials,
+  .integrations {
+    padding: var(--space-32) 0 calc(var(--space-32) * 1.5);
+  }
+}

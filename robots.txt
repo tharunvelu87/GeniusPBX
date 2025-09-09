@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Block access to sensitive directories
+Disallow: /php/
+Disallow: /js/
+Disallow: /css/
+Disallow: /assets/
+Disallow: /*.pdf
+
+# Allow access to important files
+Allow: /assets/genpb.png
+Allow: /css/styles.css
+Allow: /js/main.js
+
+# Sitemap location
+Sitemap: https://geniuspbx.com/sitemap.xml
+
+# Crawl delay for politeness
+Crawl-delay: 1
+
+# Specific bot instructions
+User-agent: Googlebot
+Allow: /css/
+Allow: /js/
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /css/
+Allow: /js/
+Allow: /assets/
